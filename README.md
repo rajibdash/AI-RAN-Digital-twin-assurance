@@ -1,8 +1,22 @@
 # AI-Assisted RAN Assurance with Shadow-Mode Action Validation
 
-[![CI](https://github.com/omidrahimirad/ai-ran-digital-twin-assurance/actions/workflows/ci.yml/badge.svg)](https://github.com/omidrahimirad/ai-ran-digital-twin-assurance/actions/workflows/ci.yml)
+<h1 align="center">AI-RAN-Digital-twin-assurance</h1>
+
+<p align="center">
+  <b>Build verifiable AI-RAN-Digital-twin-assurance.</b>
+</p>
+
+[![CI](https://github.com/rajibdash/AI-RAN-Digital-twin-assurance/actions/workflows/ci.yml/badge.svg)](https://github.com/rajibdash/AI-RAN-Digital-twin-assurance/actions/workflows/ci.yml)
 [![Python](https://img.shields.io/badge/Python-3.11%20%7C%203.12-blue)](pyproject.toml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+<p align="center">
+  <a href="https://github.com/rajibdash/AI-RAN-Digital-twin-assurance/">Documentation</a> ·
+  <a href="#quickstart">Quickstart</a> ·
+  <a href="#what-you-can-build">Pipelines</a> ·
+  <a href="#datasets">Datasets</a> ·
+  <a href="https://github.com/rajibdash/AI-RAN-Digital-twin-assurance/release_notes/HISTORY/">Changelog</a>
+</p>
 
 A vendor-neutral, evidence-grounded engineering prototype for multi-cell RAN monitoring,
 hybrid anomaly detection, deterministic root-cause analysis, optional verified AI
