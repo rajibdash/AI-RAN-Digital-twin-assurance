@@ -3,7 +3,7 @@ requires = ["hatchling>=1.27,<2"]
 build-backend = "hatchling.build"
 
 [project]
-name = "ai-ran-digital-twin-assurance"
+name = "AI-RAN-Digital-twin-assurance"
 version = "0.1.0"
 description = "Synthetic AI-assisted RAN assurance with a bounded state-response surrogate"
 readme = "README.md"
