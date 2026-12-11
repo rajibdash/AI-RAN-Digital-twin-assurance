@@ -147,7 +147,7 @@ for component-level data-flow and trust-boundary details.
 Python 3.11 or 3.12 and [`uv`](https://docs.astral.sh/uv/) are recommended.
 
 ```bash
-git clone https://github.com/omidrahimirad/ai-ran-digital-twin-assurance.git
+git clone https://github.com/rajibdash/AI-RAN-Digital-twin-assurance/AI-RAN-Digital-twin-assurance.git
 cd ai-ran-digital-twin-assurance
 uv sync --frozen --extra dev
 uv run --frozen ai-ran-assurance demo --scenario congestion
